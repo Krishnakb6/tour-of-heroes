@@ -1,0 +1,8 @@
+<h1>{{title}}</h1>
+<nav> 
+  <button [routerLink]="'/dashboard'" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Dashboard</button>
+  <button [routerLink]="'/heroes'" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Heroes</button>
+</nav>
+
+<router-outlet></router-outlet>
+<app-messages></app-messages>
